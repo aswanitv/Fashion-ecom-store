@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Register - Shopuniverse</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="register-container">
+        <h2>Create Account</h2>
+
+                    <p class="msg-{{ category }}"></p>
+
+        <form method="POST" action="/register">
+            <input type="text"     name="name"            placeholder="Full Name"        required>
+            <input type="email"    name="email"           placeholder="Email"            required>
+            <input type="text"     name="username"        placeholder="Username"         required>
+            <input type="password" name="password"        placeholder="Password"         required>
+            <input type="password" name="confirmPassword" placeholder="Confirm Password" required>
+            <button type="submit" class="register-btn">Register</button>
+        </form>
+
+        <div class="login-link">
+            <p>Already have an account? <a href="/login">Login here</a></p>
+        </div>
+    </div>
+
+</body>
+</html>
