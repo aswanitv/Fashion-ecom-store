@@ -80,7 +80,6 @@ def login():
             return redirect(url_for("login"))
 
     return render_template("login.html")
-
 @app.route("/logout")
 def logout():
     session.clear()
